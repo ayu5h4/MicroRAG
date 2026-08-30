@@ -1,0 +1,6 @@
+$env:DEFAULT_SUPERUSER_EMAIL = "admin@microrag.io"       # Or your email
+$env:DEFAULT_SUPERUSER_PASSWORD = "ayu5h4" # Your password
+$env:DEFAULT_SUPERUSER_NICKNAME = "MicroRAG Admin"
+
+# Then start the server
+python api/ragflow_server.py
