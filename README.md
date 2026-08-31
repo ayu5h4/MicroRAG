@@ -1,5 +1,4 @@
-Created d:\fuck around\v25-microRAG\ragflow\LOCAL_SETUP.md
-Ran command: `@'
+
 # MicroRAG — Local Setup & Operations Guide
 
 This guide covers everything you need to run, configure, and troubleshoot **MicroRAG** on your local machine.
